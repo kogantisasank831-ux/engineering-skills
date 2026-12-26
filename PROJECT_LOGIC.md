@@ -1,13 +1,12 @@
 # Repository and engineering toolkit logic
 
-Last reviewed: 2026-11-08. Scope: repository navigation and the shared engineering toolkit. This is not a completed specification of every application in this repository.
+Last reviewed: 2026-11-08. Scope: repository navigation and the shared engineering toolkit. The applications have their own repositories.
 
 ## Evidence and component boundary
 
 | Evidence | What is established | Limit |
 |---|---|---|
-| Root README.md | Describes the Transformer Explainer browser-based learning application. | This change does not audit its implementation or deployment. |
-| Repository root directories | `src/`, `static/`, `AlphaLink/`, and `Orbit/` are present. | Directory presence alone does not verify application features or readiness. |
+| Repository history | Moved on 2026-12-26, with its history, from [transformer-explainer](https://github.com/kogantisasank831-ux/transformer-explainer), which also held the applications. | Applications are not in this repository; older records may name them. |
 | User instructions, 2026-10-21 | Keep reusable engineering skills in this repository's `skills/`; cover backend and data science; add agent guidance and project-logic documentation. | Future catalog entries are not implemented until their packages exist. |
 
 ## Current toolkit behavior

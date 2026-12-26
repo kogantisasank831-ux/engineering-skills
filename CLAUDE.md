@@ -1,6 +1,6 @@
 # Claude Code guidance
 
-This repository holds a 71-skill engineering bank in `skills/` plus several projects. Load as little as possible.
+This repository holds a 71-skill engineering bank in `skills/` and the guides in `docs/`. Projects live in their own repositories. Load as little as possible.
 
 ## Token budget rules
 
